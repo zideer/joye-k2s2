@@ -1,8 +1,8 @@
 export default {
   id: 6,
   title: '植树节的小树',
-  date: '2024-03-12',
-  age: '3 岁 8 个月',
+  date: '2025-03-12',
+  age: '4 岁 8 个月',
   chapter: 1,
   category: 'season',
   keywords: ['植树节', '小树', '泥土', '爷爷', '长大'],

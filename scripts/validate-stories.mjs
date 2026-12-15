@@ -68,7 +68,7 @@ for (const story of stories) {
     errors.push('写作技巧缺少名称或说明');
   }
   if (!story.writingTips?.takeaway) errors.push('写作技巧缺少总结');
-  if (story.date < '2024-02-26' || story.date > '2024-07-05') errors.push('日期超出本学期范围');
+  if (story.date < '2025-02-26' || story.date > '2025-07-05') errors.push('日期超出本学期范围');
 
   const bodyCount = countHan((story.body || []).join(''));
   const reflectionCount = countHan(story.reflection || '');

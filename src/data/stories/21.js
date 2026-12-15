@@ -1,8 +1,8 @@
 export default {
   id: 21,
   title: '豆豆第一次去公园',
-  date: '2024-05-16',
-  age: '3 岁 10 个月',
+  date: '2025-05-17',
+  age: '4 岁 10 个月',
   chapter: 3,
   category: 'pets',
   keywords: ['豆豆', '公园', '牵引绳', '规矩', '爷爷'],

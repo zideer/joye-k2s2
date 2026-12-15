@@ -1,8 +1,8 @@
 export default {
   id: 1,
   title: '开学第一天，春天在门口',
-  date: '2024-02-26',
-  age: '3 岁 7 个月',
+  date: '2025-02-26',
+  age: '4 岁 7 个月',
   chapter: 1,
   category: 'school',
   keywords: ['开学', '中班下学期', '梅花', '米老师', '惊喜'],

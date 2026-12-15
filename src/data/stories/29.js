@@ -1,8 +1,8 @@
 export default {
   id: 29,
   title: '夏至：最长的一天',
-  date: '2024-06-21',
-  age: '3 岁 11 个月',
+  date: '2025-06-21',
+  age: '4 岁 11 个月',
   chapter: 5,
   category: 'season',
   keywords: ['夏至', '最长的一天', '影子', '绿豆汤', '爷爷'],

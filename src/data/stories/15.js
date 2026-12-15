@@ -1,8 +1,8 @@
 export default {
   id: 15,
   title: '谷雨：种子醒来了',
-  date: '2024-04-19',
-  age: '3 岁 9 个月',
+  date: '2025-04-20',
+  age: '4 岁 9 个月',
   chapter: 3,
   category: 'season',
   keywords: ['谷雨', '种子', '发芽', '酸奶盒', '等待'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in spring. A long row of clean yogurt cups filled with dark soil, each labeled with colored marker and a small wooden stick. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), leans in very close, nose almost touching the soil, eyes wide, watching one tiny curved white bean sprout just breaking through, a crumb of soil on it. Fingerprints on the window glass, soft green light outside. Full of quiet wonder. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
-    '四月十九日，谷雨。',
+    '四月二十日，谷雨。',
     '米老师在黑板上写了两个字：谷雨。',
     '“谷雨是什么？”张申浦问。',
     '“是春天的最后一个节气。”米老师说，“谷雨一到，雨水多了，种子就醒过来了。”',

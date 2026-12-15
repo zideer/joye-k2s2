@@ -1,8 +1,8 @@
 export default {
   id: 34,
   title: '夏夜里的星星',
-  date: '2024-07-03',
-  age: '3 岁 11 个月',
+  date: '2025-07-03',
+  age: '4 岁 11 个月',
   chapter: 5,
   category: 'imagination',
   keywords: ['夏夜', '星星', '手电筒', '爷爷', '光'],

@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '父亲节的礼物',
-  date: '2024-06-16',
-  age: '3 岁 11 个月',
+  date: '2025-06-15',
+  age: '4 岁 11 个月',
   chapter: 4,
   category: 'family',
   keywords: ['父亲节', '鞋带', '礼物', '爸爸', '运动会'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home entryway in early morning light. A young father (thin round glasses, light blue home clothes) crouches on a small mat, holding an old pair of running shoes with worn uppers, now laced with brand-new dark blue shoelaces tied in a slightly crooked bow. Beside him stands a 4-year-old girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin, pajamas), smiling at him. A hand-drawn card rests on the shoe cabinet. Quiet, warm, wordless emotion. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
-    '父亲节是六月十六日。',
+    '父亲节是六月十五日。',
     '我很早就想好了要送什么。',
     '不是画。画我送过很多次了。',
     '也不是手工。我做的纸花，爸爸每次都夸，可是他把花插在电脑旁边，一个星期就落了灰。',

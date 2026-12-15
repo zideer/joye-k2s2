@@ -1,8 +1,8 @@
 export default {
   id: 19,
   title: '立夏：称一称我有多重',
-  date: '2024-05-06',
-  age: '3 岁 9 个月',
+  date: '2025-05-05',
+  age: '4 岁 9 个月',
   chapter: 3,
   category: 'culture',
   keywords: ['立夏', '称人', '斗蛋', '蚕豆饭', '奶奶'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small Chinese courtyard in early summer, brick ground dappled with leaf shadows. An old wooden steelyard scale hangs from an iron hook, a bamboo basket suspended from it. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), sits inside the basket, holding the rim, feet just off the ground, laughing. A Chinese grandmother (short grey hair, navy cardigan, beige apron) steadies the beam and slides the weight with one hand. A small square table nearby with a bowl of green broad beans, boiled eggs, and colorful braided egg pouches. Warm, funny, traditional mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
-    '五月六日，立夏。',
+    '五月五日，立夏。',
     '早上，奶奶在厨房里剥蚕豆。',
     '蚕豆是昨天买的，一大袋，鼓鼓的，豆荚像一只一只绿色的小船。',
     '“奶奶，我帮你剥。”',

@@ -1,8 +1,8 @@
 export default {
   id: 20,
   title: '母亲节的早餐',
-  date: '2024-05-12',
-  age: '3 岁 10 个月',
+  date: '2025-05-11',
+  age: '4 岁 10 个月',
   chapter: 3,
   category: 'family',
   keywords: ['母亲节', '早餐', '煎蛋', '卡片', '妈妈'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen at dawn, pale cool light through the window. A young father (thin round glasses, light blue home clothes, apron) flips a fried egg with a spatula at the stove. A 4-year-old Chinese girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin askew, pajamas), stands on a low wooden stool, holding a hand-drawn card. The dining table has a glass of warm milk, two slices of toast, a small dish of tomato slices. Cozy, secretive, tender morning mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
-    '母亲节是五月十二日。',
+    '母亲节是五月十一日。',
     '这一天，妈妈要上早班。',
     '前一天晚上，爸爸在我耳边小声说：“明天六点起，我们做早餐。”',
     '“几点？”',

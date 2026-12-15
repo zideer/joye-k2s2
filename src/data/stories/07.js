@@ -1,8 +1,8 @@
 export default {
   id: 7,
   title: '豆豆学会坐下',
-  date: '2024-03-15',
-  age: '3 岁 8 个月',
+  date: '2025-03-14',
+  age: '4 岁 8 个月',
   chapter: 1,
   category: 'pets',
   keywords: ['豆豆', '训练', '耐心', '零食', '第七天'],

@@ -1,8 +1,8 @@
 export default {
   id: 27,
   title: '端午：艾草、粽子和龙舟',
-  date: '2024-06-10',
-  age: '3 岁 11 个月',
+  date: '2025-06-10',
+  age: '4 岁 11 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['端午', '艾草', '粽子', '五彩绳', '龙舟'],

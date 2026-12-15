@@ -1,8 +1,8 @@
 export default {
   id: 31,
   title: '豆豆走丢了',
-  date: '2024-06-27',
-  age: '3 岁 11 个月',
+  date: '2025-06-27',
+  age: '4 岁 11 个月',
   chapter: 5,
   category: 'emotion',
   keywords: ['豆豆', '走丢', '寻找', '喊名字', '牵引绳'],

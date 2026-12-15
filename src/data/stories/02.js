@@ -1,8 +1,8 @@
 export default {
   id: 2,
   title: '豆豆来了',
-  date: '2024-02-28',
-  age: '3 岁 7 个月',
+  date: '2025-02-28',
+  age: '4 岁 7 个月',
   chapter: 1,
   category: 'pets',
   keywords: ['豆豆', '泰迪狗', '妈妈', '取名', '惊喜'],

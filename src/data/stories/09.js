@@ -1,8 +1,8 @@
 export default {
   id: 9,
   title: '蛋宝宝住进我的口袋',
-  date: '2024-03-26',
-  age: '3 岁 8 个月',
+  date: '2025-03-26',
+  age: '4 岁 8 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['护蛋', '蛋宝宝', '取名', '责任', '米老师'],

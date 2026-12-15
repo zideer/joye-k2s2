@@ -84,7 +84,7 @@ const stopSection = (stop, index) => `
 const profile = [
   { label: '名字', value: '豆豆', note: '因为两条眉毛像两个逗号，也因为奶奶的赤豆汤' },
   { label: '品种', value: '泰迪', note: '白色卷毛，身上点缀许多橙色斑块' },
-  { label: '到家', value: '2024 年 2 月 28 日', note: '春节后，妈妈从同事家抱回来' },
+  { label: '到家', value: '2 月 28 日', note: '春节后，妈妈从同事家抱回来' },
   { label: '喜欢', value: '肉干、拖鞋、晒太阳、闻电线杆', note: '还有佳宜放学回来的那一声门响' },
   { label: '害怕', value: '黑、打雷、洗澡水、大狗', note: '怕的时候会躲到佳宜腿后面' },
   { label: '会的事', value: '坐下、走左边、听名字', note: '学了七天，一次比一次稳' }
@@ -137,7 +137,7 @@ export const doudouPage = {
             <h1>它叫豆豆，<br />是我家的小狗</h1>
             <p class="special-hero__lead">春节后，妈妈从同事家抱回一只泰迪狗。它只有一只鞋盒那么大，白毛上点缀着橙色的斑，两条小眉毛像两个逗号。这个春天，它学会了坐下，学会了走左边，也学会了在听见自己名字的时候，跑回来。</p>
             <div class="special-hero__meta">
-              <span>${icon('sun')} 2024 年 2 月 28 日到家</span>
+              <span>${icon('sun')} 2 月 28 日到家</span>
               <span>${icon('book')} 泰迪 · 白色卷毛</span>
               <span>${icon('heart')} 于家的小成员</span>
             </div>

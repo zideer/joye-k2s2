@@ -14,7 +14,7 @@ const principles = [
   {
     icon: 'leaf',
     title: '成长藏在很小的事情里',
-    text: '一只狗学会坐下、一个蛋宝宝摔在地上、一根没有系好的鞋带。故事不追求惊天动地的转折，而是把一天认真看完：一个三岁多的小孩，是怎么从“我不想”走到“我再试一次”的。'
+    text: '一只狗学会坐下、一个蛋宝宝摔在地上、一根没有系好的鞋带。故事不追求惊天动地的转折，而是把一天认真看完：一个四岁多的小孩，是怎么从“我不想”走到“我再试一次”的。'
   },
   {
     icon: 'heart',
@@ -84,7 +84,7 @@ const faqs = [
   },
   {
     q: '为什么佳宜说话这么简单？',
-    a: '因为她才三岁多。这一册从三岁七个月写到三岁十一个月，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像被谁挖走了一块”，不会说“我懂得了生命的脆弱”。这不是偷懒，而是这个系列最重要的真实感。'
+    a: '因为她才三岁多。这一册从四岁七个月写到四岁十一个月，故事刻意保留了小小孩的短句、重复和具体想法：她会说“心里像被谁挖走了一块”，不会说“我懂得了生命的脆弱”。这不是偷懒，而是这个系列最重要的真实感。'
   },
   {
     q: '豆豆是真的吗？',
@@ -94,7 +94,7 @@ const faqs = [
 
 export const aboutPage = {
   title: '关于我们',
-  description: '《于佳宜成长日记》的创作手记：星光国际幼儿园的世界观、创作原则、K2-S2 目录、十八学期计划，以及这个纯静态网站的制作方式。',
+  description: '《佳宜时光》的创作手记：星光国际幼儿园的世界观、创作原则、K2-S2 目录、十八学期计划，以及这个纯静态网站的制作方式。',
   render: () => `
     <div class="page page--about">
       <section class="about-hero">
@@ -102,10 +102,10 @@ export const aboutPage = {
           <div class="about-hero__text">
             <p class="eyebrow"><span class="eyebrow__line"></span>关于这个系列</p>
             <h1>一个还在换牙的小女孩，<br />走进了一个春天。</h1>
-            <p class="about-hero__lead">《于佳宜成长日记》是一套原创中文儿童成长故事。第四册记录于佳宜在幼儿园中班下学期的 35 天：家里来了一只叫豆豆的小狗，幼儿园里有一场护蛋活动，爸爸参加了春季运动会，还有春分、谷雨、蚕宝宝、六一和慢慢到来的夏天。</p>
+            <p class="about-hero__lead">《佳宜时光》是一套原创中文儿童成长故事。第四册记录于佳宜在幼儿园中班下学期的 35 天：家里来了一只叫豆豆的小狗，幼儿园里有一场护蛋活动，爸爸参加了春季运动会，还有春分、谷雨、蚕宝宝、六一和慢慢到来的夏天。</p>
             <div class="about-hero__meta">
               <span>${icon('book')} K2-S2 · 35 篇</span>
-              <span>${icon('user')} 3—5 岁 · 亲子共读</span>
+              <span>${icon('user')} 4—6 岁 · 亲子共读</span>
               <span>${icon('clover')} 星光国际幼儿园 · 中一班</span>
             </div>
           </div>
@@ -130,7 +130,7 @@ export const aboutPage = {
             </article>
             <article class="worldview-card">
               <span class="worldview-card__icon">${icon('clock')}</span>
-              <h3>2023—2024 学年 · 下学期</h3>
+              <h3>中班下学期</h3>
               <p>故事从二月末的开学第一天开始，到七月上旬的一声“再见”结束。开学时教室的窗花还没撕，接着是春雨、清明、运动会、六一，最后是蝉声和暑假。日期、天气和衣物尽量连续，上一件小事会在下一周留下痕迹。</p>
             </article>
             <article class="worldview-card">
@@ -141,7 +141,7 @@ export const aboutPage = {
           </div>
           <blockquote class="about-quote">
             “我们想记录的不是一个孩子如何变得优秀，而是一个孩子如何慢慢学会照顾，也慢慢认识自己。”
-            <cite>——《于佳宜成长日记》创作组</cite>
+            <cite>——《佳宜时光》创作组</cite>
           </blockquote>
         </section>
 
@@ -293,7 +293,7 @@ export const aboutPage = {
             <h2>${site.title}</h2>
             <p>${site.english} · ${site.semester} · ${site.semesterCode}</p>
             <p class="about-footer-card__small">本作品为原创虚构故事。人物、学校与事件均为创作，如有雷同纯属巧合。人物图片为系列统一的原创设定图，故事插图仍在逐步补齐，不使用任何已有出版物的插图或角色形象。</p>
-            <span>© ${site.copyrightYear} Joye's Little Big World 创作组</span>
+            <span>© Joye's Golden Times 创作组</span>
           </div>
         </aside>
       </div>

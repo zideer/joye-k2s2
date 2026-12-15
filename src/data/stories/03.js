@@ -1,8 +1,8 @@
 export default {
   id: 3,
   title: '豆豆的第一个夜晚',
-  date: '2024-03-02',
-  age: '3 岁 7 个月',
+  date: '2025-03-02',
+  age: '4 岁 7 个月',
   chapter: 1,
   category: 'pets',
   keywords: ['豆豆', '夜晚', '想妈妈', '陪伴', '月光'],

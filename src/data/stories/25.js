@@ -1,8 +1,8 @@
 export default {
   id: 25,
   title: '六一节目排练',
-  date: '2024-05-29',
-  age: '3 岁 10 个月',
+  date: '2025-05-29',
+  age: '4 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['六一', '排练', '小星星', '站位', '米老师'],

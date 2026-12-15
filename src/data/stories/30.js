@@ -1,8 +1,8 @@
 export default {
   id: 30,
   title: '大班哥哥姐姐毕业了',
-  date: '2024-06-25',
-  age: '3 岁 11 个月',
+  date: '2025-06-25',
+  age: '4 岁 11 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['毕业', '大班', '典礼', '纸飞机', '明年'],

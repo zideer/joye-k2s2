@@ -1,12 +1,11 @@
 export const site = {
-  title: '于佳宜成长日记',
-  english: "Joye's Little Big World",
+  title: '佳宜时光',
+  english: "Joye's Golden Times",
   tagline: '记录一个普通女孩不普通的成长。',
   description:
     '原创中文儿童成长故事系列。于佳宜的幼儿园中班下学期，35 篇成长日记：春节后家里来了一只泰迪狗豆豆，幼儿园里有一场护蛋活动，爸爸参加了春季运动会，还有春天、蚕宝宝、六一和慢慢到来的夏天。',
   semester: '幼儿园中班下学期',
   semesterCode: 'K2-S2',
-  schoolYear: '2023—2024 学年',
   kindergarten: '星光国际幼儿园',
   className: '中一班',
   storyCount: 35,
@@ -14,8 +13,7 @@ export const site = {
   friendCount: 6,
   baseUrl: 'https://zideer.github.io/joye-k2s2',
   repoName: 'joye-k2s2',
-  copyrightYear: 2024,
-  ageRange: '3—5 岁 · 亲子共读',
+  ageRange: '4—6 岁 · 亲子共读',
   theme: '春天长一寸，我也长一寸。',
   motto: '你好，春天！我是于佳宜。'
 };

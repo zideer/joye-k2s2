@@ -1,8 +1,8 @@
 export default {
   id: 22,
   title: '小满：麦子胖了',
-  date: '2024-05-20',
-  age: '3 岁 10 个月',
+  date: '2025-05-21',
+  age: '4 岁 10 个月',
   chapter: 4,
   category: 'season',
   keywords: ['小满', '麦穗', '麦粒', '麦仁粥', '未满'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
-    '五月二十日，小满。',
+    '五月二十一日，小满。',
     '早上，米老师抱进来一束黄黄的东西。',
     '它像一把很大的、很细的刷子，又像一把被风吹乱的头发。顶上有很多细细的须，一根一根往外伸。',
     '“这是什么？”张申浦问。',
@@ -90,7 +90,7 @@ export default {
     '我喝了两碗。',
     '喝完，我坐在椅子上，忽然想起米老师那句话：',
     '差不多满了，可是还没有全满。',
-    '我摸了摸自己的头。我快四岁了，什么都会一点点：会写自己的名字，会系鞋带，会照顾豆豆，会给妈妈做早餐。',
+    '我摸了摸自己的头。我快五岁了，什么都会一点点：会写自己的名字，会系鞋带，会照顾豆豆，会给妈妈做早餐。',
     '可是我也有很多不会：不会游泳，不会骑两轮车。系的鞋带还是会开。',
     '那我也算“小满”吧。',
     '差不多满了，可还没有全满。',
@@ -127,7 +127,7 @@ export default {
     },
     {
       q: '佳宜为什么说自己也是“小满”？',
-      a: '因为她快四岁了，学会了很多事，但还有很多不会，正好是“差不多满了，还没全满”。这种感觉让她不着急。家长提示：可以请孩子说说自己“会了”和“还不会”的事。'
+      a: '因为她快五岁了，学会了很多事，但还有很多不会，正好是“差不多满了，还没全满”。这种感觉让她不着急。家长提示：可以请孩子说说自己“会了”和“还不会”的事。'
     }
   ]
 };

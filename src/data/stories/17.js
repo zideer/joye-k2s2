@@ -1,8 +1,8 @@
 export default {
   id: 17,
   title: '运动会前的练习',
-  date: '2024-04-26',
-  age: '3 岁 9 个月',
+  date: '2025-04-29',
+  age: '4 岁 9 个月',
   chapter: 3,
   category: 'family',
   keywords: ['运动会', '爸爸', '接力棒', '练习', '小区'],

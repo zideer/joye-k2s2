@@ -1,8 +1,8 @@
 export default {
   id: 33,
   title: '暑假计划单',
-  date: '2024-07-01',
-  age: '3 岁 11 个月',
+  date: '2025-07-01',
+  age: '4 岁 11 个月',
   chapter: 5,
   category: 'family',
   keywords: ['暑假', '计划', '冰箱', '豆豆', '留白'],

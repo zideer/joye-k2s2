@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '六一：舞台上的小星星',
-  date: '2024-06-01',
-  age: '3 岁 10 个月',
+  date: '2025-06-01',
+  age: '4 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['六一', '演出', '化妆', '小星星', '妈妈'],

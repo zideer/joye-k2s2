@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '蚕宝宝住进教室',
-  date: '2024-05-23',
-  age: '3 岁 10 个月',
+  date: '2025-05-22',
+  age: '4 岁 10 个月',
   chapter: 4,
   category: 'school',
   keywords: ['蚕宝宝', '桑叶', '蚁蚕', '值日', '害怕'],
