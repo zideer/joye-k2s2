@@ -2,25 +2,25 @@ export default {
   id: 34,
   title: '夏夜里的星星',
   date: '2024-07-03',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'imagination',
   keywords: ['夏夜', '星星', '手电筒', '爷爷', '光'],
   summary:
-    '夏天的一个晚上，爸爸带我到楼下看星星。城市里的星星很少，只有几颗，淡淡的。我带上生日那天得到的手电筒，照树叶、照墙、照豆豆的眼睛。爷爷说，他小时候，天上的星星多得能铺成一条路。',
+    '夏天的一个晚上，爸爸带我到楼下看星星。城市里的星星很少，只有几颗，淡淡的。我带上六一那天得到的手电筒，照树叶、照墙、照豆豆的眼睛。爷爷说，他小时候，天上的星星多得能铺成一条路。',
   cover: {
     src: '',
     alt: '夏夜的小区空地，佳宜举着手电筒往天上照，一道细细的光柱伸进深蓝色的夜空，爸爸坐在旁边的石凳上抬头看',
     description:
       '夏夜的小区空地，天空是深蓝偏黑，只有几颗淡淡的星。佳宜站在空地上，两手举着一支银色小手电筒，光柱斜斜地射向天空，能看见空气里细小的浮尘。爸爸（细框圆眼镜、浅蓝短袖）坐在旁边的石凳上，仰头看着天。地上有一小圈光晕。远处楼房的窗户亮着几盏灯。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound on a summer night, deep blue-black sky with a few faint stars. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), stands in an open paved area holding a small silver flashlight with both hands, its beam slanting up into the sky, tiny dust motes visible in the light. Her father (thin round glasses, light blue short sleeves) sits on a stone bench nearby, looking up. A small pool of light on the ground, a few lit windows in the distance. Quiet, dreamy, intimate mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound on a summer night, deep blue-black sky with a few faint stars. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), stands in an open paved area holding a small silver flashlight with both hands, its beam slanting up into the sky, tiny dust motes visible in the light. Her father (thin round glasses, light blue short sleeves) sits on a stone bench nearby, looking up. A small pool of light on the ground, a few lit windows in the distance. Quiet, dreamy, intimate mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '夏天的晚上，天黑得很晚。',
     '八点多，天才完全暗下来。',
     '“爸爸，”我说，“我们去看星星。”',
     '“看星星？”',
-    '“你生日那天送我手电筒，说夏天可以看星星。”',
+    '“六一那天你送我手电筒，说夏天可以看星星。”',
     '爸爸放下手机。他想了想，说：“好。走吧。”',
     '我们下楼。',
     '晚上的小区和白天的样子不一样。',

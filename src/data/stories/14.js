@@ -2,7 +2,7 @@ export default {
   id: 14,
   title: '春雨里的蜗牛',
   date: '2024-04-10',
-  age: '4 岁 11 个月',
+  age: '3 岁 9 个月',
   chapter: 2,
   category: 'season',
   keywords: ['春雨', '蜗牛', '水洼', '纸船', '娜塔莎老师'],
@@ -13,7 +13,7 @@ export default {
     alt: '春雨初停的幼儿园操场边，佳宜蹲在水洼旁，一只蜗牛正从湿润的砖缝里探出触角，旁边漂着一只白纸船',
     description:
       '雨后清晨的幼儿园操场边，地面湿亮，砖缝里积着小小的水洼，水里映着灰白的天空和一小块绿。一只褐色壳的蜗牛贴在砖沿上，两根触角探出来。佳宜蹲在旁边，膝盖上沾着泥点，一只手套着雨靴。几步远的水洼里漂着一只小小的白纸船。草叶上挂着水珠。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the edge of a kindergarten playground just after spring rain. Wet shining ground, small puddles in brick joints reflecting pale sky. A brown-shelled snail clings to the brick edge, two tentacles out. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow raincoat, muddy knees), crouches close, looking at it with delight. A small white paper boat floats in a nearby puddle. Water droplets on grass blades, soft grey-green morning light, fresh and quiet. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the edge of a kindergarten playground just after spring rain. Wet shining ground, small puddles in brick joints reflecting pale sky. A brown-shelled snail clings to the brick edge, two tentacles out. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow raincoat, muddy knees), crouches close, looking at it with delight. A small white paper boat floats in a nearby puddle. Water droplets on grass blades, soft grey-green morning light, fresh and quiet. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '春雨下了三天。',

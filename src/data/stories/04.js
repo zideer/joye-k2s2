@@ -2,7 +2,7 @@ export default {
   id: 4,
   title: '豆豆打疫苗',
   date: '2024-03-05',
-  age: '4 岁 10 个月',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'growth',
   keywords: ['豆豆', '疫苗', '宠物医院', '害怕', '勇气'],

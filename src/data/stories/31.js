@@ -2,7 +2,7 @@ export default {
   id: 31,
   title: '豆豆走丢了',
   date: '2024-06-27',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'emotion',
   keywords: ['豆豆', '走丢', '寻找', '喊名字', '牵引绳'],
@@ -13,7 +13,7 @@ export default {
     alt: '傍晚的小区，天已经暗下来，路灯刚亮，佳宜蹲在一片灌木丛前，两只手伸进去，眼睛里都是泪',
     description:
       '傍晚的小区，天是深蓝灰色，路灯刚亮，光晕发黄。一大片灌木丛长在楼与楼之间，枝叶密密地挤在一起。佳宜蹲在灌木前，膝盖跪在地上，两只手伸进枝叶里，脸上有泪痕，头发乱了，星星发卡歪到一边。爷爷站在她身后，手里拎着一条空牵引绳。地面上有零星的灯光。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 5-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 4-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '那天傍晚，我照例带豆豆下楼。',

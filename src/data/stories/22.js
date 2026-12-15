@@ -2,7 +2,7 @@ export default {
   id: 22,
   title: '小满：麦子胖了',
   date: '2024-05-20',
-  age: '5 岁 1 个月',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'season',
   keywords: ['小满', '麦穗', '麦粒', '麦仁粥', '未满'],
@@ -13,7 +13,7 @@ export default {
     alt: '教室的窗边，桌上摆着一束带芒的麦穗，佳宜低头在手心里搓麦粒，米老师在她旁边笑着看，桌上还有一小碗麦仁粥',
     description:
       '五月教室的窗边，阳光很好。木桌上放着一束金黄的麦穗，麦芒细长，微微发亮。佳宜双手捧着几颗麦粒，低头看着手心，桌上散着一小堆麦壳和麦粒。米老师（高马尾、米白开衫、向日葵胸针）弯下腰，指着麦穗给她看。旁边一只小碗里盛着淡褐色的麦仁粥，冒着一点热气。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '五月二十日，小满。',
@@ -90,7 +90,7 @@ export default {
     '我喝了两碗。',
     '喝完，我坐在椅子上，忽然想起米老师那句话：',
     '差不多满了，可是还没有全满。',
-    '我摸了摸自己的头。我五岁了，什么都会一点点：会写自己的名字，会系鞋带，会照顾豆豆，会给妈妈做早餐。',
+    '我摸了摸自己的头。我快四岁了，什么都会一点点：会写自己的名字，会系鞋带，会照顾豆豆，会给妈妈做早餐。',
     '可是我也有很多不会：不会游泳，不会骑两轮车。系的鞋带还是会开。',
     '那我也算“小满”吧。',
     '差不多满了，可还没有全满。',
@@ -127,7 +127,7 @@ export default {
     },
     {
       q: '佳宜为什么说自己也是“小满”？',
-      a: '因为她五岁了，学会了很多事，但还有很多不会，正好是“差不多满了，还没全满”。这种感觉让她不着急。家长提示：可以请孩子说说自己“会了”和“还不会”的事。'
+      a: '因为她快四岁了，学会了很多事，但还有很多不会，正好是“差不多满了，还没全满”。这种感觉让她不着急。家长提示：可以请孩子说说自己“会了”和“还不会”的事。'
     }
   ]
 };

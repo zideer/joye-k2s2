@@ -2,7 +2,7 @@ export default {
   id: 33,
   title: '暑假计划单',
   date: '2024-07-01',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'family',
   keywords: ['暑假', '计划', '冰箱', '豆豆', '留白'],
@@ -13,7 +13,7 @@ export default {
     alt: '家里的餐桌旁，一张大白纸铺在桌上，纸上画着格子，佳宜拿着彩笔在上面写字，豆豆的一只前爪正踩在纸角上',
     description:
       '暑假第一天的家中餐桌，午后的光很亮。桌上铺着一张大白纸，纸上用尺子画出了很多空格子，格子边写着歪歪的字，还画了小太阳和游泳池的小图。佳宜跪在椅子上，握着彩笔，正在写字。豆豆（白色卷毛、橙色斑块）站在桌边，一只前爪踩在纸角上，纸上留下一个浅灰的爪印。妈妈在旁边削铅笔，爸爸端着一杯水。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese dining table on a bright summer afternoon. A large white sheet with hand-ruled grid boxes, crooked handwriting and small drawings of a sun and a swimming pool. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), kneels on a chair, holding a colored pen, writing. A small teddy poodle with white curly fur and orange patches stands at the table edge, one front paw on the corner of the paper, leaving a faint paw print. A mother sharpens a pencil, a father holds a glass of water. Warm, domestic, cheerful mood, no readable text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese dining table on a bright summer afternoon. A large white sheet with hand-ruled grid boxes, crooked handwriting and small drawings of a sun and a swimming pool. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), kneels on a chair, holding a colored pen, writing. A small teddy poodle with white curly fur and orange patches stands at the table edge, one front paw on the corner of the paper, leaving a faint paw print. A mother sharpens a pencil, a father holds a glass of water. Warm, domestic, cheerful mood, no readable text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '七月一日，暑假第一天。',

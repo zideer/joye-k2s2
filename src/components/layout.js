@@ -61,7 +61,7 @@ export const footer = () => `
         <span class="site-footer__mark">${icon('clover')}</span>
         <div>
           <strong>于佳宜成长日记</strong>
-          <p>一个五岁的小女孩，和她的中班下学期 35 个故事。</p>
+          <p>一个三岁多的小女孩，和她的中班下学期 35 个故事。</p>
         </div>
       </div>
 

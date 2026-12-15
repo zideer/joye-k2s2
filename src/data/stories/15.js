@@ -2,7 +2,7 @@ export default {
   id: 15,
   title: '谷雨：种子醒来了',
   date: '2024-04-19',
-  age: '4 岁 11 个月',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'season',
   keywords: ['谷雨', '种子', '发芽', '酸奶盒', '等待'],
@@ -13,7 +13,7 @@ export default {
     alt: '教室的窗台上排着一排洗干净的酸奶盒，每个盒里装着黑土，佳宜的脸凑得很近，土里冒出一个弯弯的白色小芽',
     description:
       '春天教室的窗台，阳光斜照。窗台上排着一长排洗干净的酸奶盒，每个盒子里装着深褐色的土，盒身用彩笔写着名字，插着小木签。佳宜把脸凑得很近，鼻尖几乎碰到土面，一个小小的白色豆芽刚刚顶出土，弯弯的，顶着一点土粒。窗玻璃上有手印。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in spring. A long row of clean yogurt cups filled with dark soil, each labeled with colored marker and a small wooden stick. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), leans in very close, nose almost touching the soil, eyes wide, watching one tiny curved white bean sprout just breaking through, a crumb of soil on it. Fingerprints on the window glass, soft green light outside. Full of quiet wonder. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in spring. A long row of clean yogurt cups filled with dark soil, each labeled with colored marker and a small wooden stick. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), leans in very close, nose almost touching the soil, eyes wide, watching one tiny curved white bean sprout just breaking through, a crumb of soil on it. Fingerprints on the window glass, soft green light outside. Full of quiet wonder. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '四月十九日，谷雨。',

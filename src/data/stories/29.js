@@ -2,7 +2,7 @@ export default {
   id: 29,
   title: '夏至：最长的一天',
   date: '2024-06-21',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'season',
   keywords: ['夏至', '最长的一天', '影子', '绿豆汤', '爷爷'],
@@ -13,7 +13,7 @@ export default {
     alt: '夏至傍晚的小区，天还很亮，佳宜在砖路上跳绳，影子被夕阳拉得很长，爷爷坐在树下的绿色小马扎上摇蒲扇',
     description:
       '夏至傍晚的小区，天是浅浅的橘粉色，太阳还没落。砖路上，佳宜在跳绳，绳子甩成一圈模糊的弧，她的影子被拉得很长很长，一直伸到路边。爷爷（花白短发、旧鸭舌帽、军绿色外套）坐在梧桐树下的绿色帆布小马扎上，一手摇蒲扇，脚边放着一只装绿豆汤的保温杯。远处有人遛狗。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十一日，夏至。',

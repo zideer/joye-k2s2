@@ -2,7 +2,7 @@ export default {
   id: 10,
   title: '护蛋第一天',
   date: '2024-03-27',
-  age: '4 岁 10 个月',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'growth',
   keywords: ['护蛋', '第一天', '慢慢走', '张申浦', '小被子'],

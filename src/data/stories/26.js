@@ -2,7 +2,7 @@ export default {
   id: 26,
   title: '六一：舞台上的小星星',
   date: '2024-06-01',
-  age: '5 岁 1 个月',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['六一', '演出', '化妆', '小星星', '妈妈'],
@@ -13,7 +13,7 @@ export default {
     alt: '幼儿园的小礼堂舞台上，孩子们举着双手扮成星星，佳宜站在第一排最右边，台下的家长席上有人举着手机',
     description:
       '六一的幼儿园小礼堂，舞台背景是孩子们自己画的星空，挂着纸做的月亮和星星。十几个孩子站在台上，穿着统一的黄色短袖，胸前贴着星星，双手举过头顶。佳宜站在第一排最右边，脸上的腮红很红，嘴唇涂了口红。台下是家长席，一位妈妈举着手机在拍，爷爷举着相机。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium on Children's Day. Stage backdrop of a hand-painted starry sky with paper moon and stars. A dozen Chinese children in matching yellow T-shirts with star stickers stand in rows, both arms raised overhead. At the far right of the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, rosy painted cheeks, red lips), performs with a nervous bright smile. In the audience, a mother holds up a phone, a grandfather with a flat cap holds a camera. Warm stage light, joyful and a little nervous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium on Children's Day. Stage backdrop of a hand-painted starry sky with paper moon and stars. A dozen Chinese children in matching yellow T-shirts with star stickers stand in rows, both arms raised overhead. At the far right of the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, rosy painted cheeks, red lips), performs with a nervous bright smile. In the audience, a mother holds up a phone, a grandfather with a flat cap holds a camera. Warm stage light, joyful and a little nervous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月一日，早上七点。',

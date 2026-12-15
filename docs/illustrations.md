@@ -30,7 +30,7 @@
 | 13 | 2024-04-04 | 清明：青团、风筝和一场小雨 | 清明前夕的厨房，奶奶在案板上揉青绿色的糯米面团，佳宜踮着脚往面团里加艾草汁，蒸锅冒着白汽 |
 | 14 | 2024-04-10 | 春雨里的蜗牛 | 春雨初停的幼儿园操场边，佳宜蹲在水洼旁，一只蜗牛正从湿润的砖缝里探出触角，旁边漂着一只白纸船 |
 | 15 | 2024-04-19 | 谷雨：种子醒来了 | 教室的窗台上排着一排洗干净的酸奶盒，每个盒里装着黑土，佳宜的脸凑得很近，土里冒出一个弯弯的白色小芽 |
-| 16 | 2024-04-21 | 我五岁了 | 家里的餐桌旁，五根细细的蜡烛插在小蛋糕上，火光映着佳宜的脸，豆豆趴在桌边仰头看 |
+| 16 | 2024-04-21 | 门框上的新线 | 家里的门框边，佳宜背贴门框站直，妈妈把尺子平放在她头顶画线，门框上排着一道道铅笔线 |
 | 17 | 2024-04-26 | 运动会前的练习 | 小区傍晚的砖路上，爸爸弯着腰把接力棒递到妈妈手里，佳宜站在旁边举着手当裁判，豆豆在草地上追着自己的影子 |
 | 18 | 2024-04-30 | 爸爸的春季运动会 | 春天的幼儿园操场，彩旗在风里飘，爸爸穿着浅蓝连帽衫在跑道上奔跑，佳宜站在跑道外的人群前，两只手举得高高的 |
 | 19 | 2024-05-06 | 立夏：称一称我有多重 | 老屋的院子里，奶奶提着一杆老秤，佳宜坐在秤钩下挂着的竹篮里，两只脚悬着，旁边的小桌上摆着一碗蚕豆和一盆彩线编的蛋兜 |
@@ -190,7 +190,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-14.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the edge of a kindergarten playground just after spring rain. Wet shining ground, small puddles in brick joints reflecting pale sky. A brown-shelled snail clings to the brick edge, two tentacles out. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow raincoat, muddy knees), crouches close, looking at it with delight. A small white paper boat floats in a nearby puddle. Water droplets on grass blades, soft grey-green morning light, fresh and quiet. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, the edge of a kindergarten playground just after spring rain. Wet shining ground, small puddles in brick joints reflecting pale sky. A brown-shelled snail clings to the brick edge, two tentacles out. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow raincoat, muddy knees), crouches close, looking at it with delight. A small white paper boat floats in a nearby puddle. Water droplets on grass blades, soft grey-green morning light, fresh and quiet. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 15 · 谷雨：种子醒来了（2024-04-19）
@@ -200,17 +200,17 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-15.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in spring. A long row of clean yogurt cups filled with dark soil, each labeled with colored marker and a small wooden stick. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), leans in very close, nose almost touching the soil, eyes wide, watching one tiny curved white bean sprout just breaking through, a crumb of soil on it. Fingerprints on the window glass, soft green light outside. Full of quiet wonder. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in spring. A long row of clean yogurt cups filled with dark soil, each labeled with colored marker and a small wooden stick. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), leans in very close, nose almost touching the soil, eyes wide, watching one tiny curved white bean sprout just breaking through, a crumb of soil on it. Fingerprints on the window glass, soft green light outside. Full of quiet wonder. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
-### 16 · 我五岁了（2024-04-21）
+### 16 · 门框上的新线（2024-04-21）
 
-- 画面：家里的餐桌旁，五根细细的蜡烛插在小蛋糕上，火光映着佳宜的脸，豆豆趴在桌边仰头看
-- 描述：春夜的家，餐桌上放着一个不大的奶油蛋糕，上面插着五根点着的细蜡烛，火光在玻璃杯上跳动。佳宜戴着黄色星星发卡，双手合在胸前闭着眼睛许愿。奶奶站在旁边笑，妈妈手里端着长寿面。白色带橙色斑块的泰迪狗豆豆把前爪搭在桌沿上，鼻子几乎碰到蛋糕。窗外是深蓝色的夜。
+- 画面：家里的门框边，佳宜背贴门框站直，妈妈把尺子平放在她头顶画线，门框上排着一道道铅笔线
+- 描述：春日上午，家里的门框旁。佳宜穿鹅黄色毛衣，背贴门框站直，脚跟并拢，下巴收着，眼睛看前面。妈妈一手拿尺子、一手拿铅笔，在她头顶画线。门框上有一排深浅不一的铅笔线。豆豆坐在旁边，仰头看着她们。阳光从窗户斜进来，在地板上铺开一块亮。
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-16.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a cozy Chinese home dining table at night in spring. A small cream cake with five thin lit candles, warm light flickering on a glass of water. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), eyes closed, hands clasped, making a wish. A grandmother in a navy cardigan smiles nearby; a mother holds a bowl of long-life noodles. A small teddy poodle, white curly fur with orange patches and comma eyebrows, rests its front paws on the table edge, nose nearly touching the cake. Deep blue night outside the window. Warm, intimate mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a cozy Chinese apartment doorway on a spring morning. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, small yellow star hairpin, pale-yellow knit sweater), stands with her back against the doorframe, heels together, chin slightly tucked, eyes forward. Her mother (black low ponytail, coral cardigan) holds a ruler flat on the girl's head and a pencil, drawing a small mark on the frame. The frame already carries a row of faint pencil marks of different heights. A small white teddy poodle with orange patches and comma eyebrows sits nearby, looking up. Warm morning light through the window, soft shadows. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 17 · 运动会前的练习（2024-04-26）
@@ -220,7 +220,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-17.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk in late April. A brick path with shadows of plane trees, street lamps just turning on. A young father (thin round glasses, light blue hoodie, track trousers, running shoes) bends forward, passing a short relay baton, sweat on his forehead. A mother in a sporty jacket reaches to take it. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands on a low stone edge with one arm raised like a referee. A small teddy poodle with orange patches chases its own shadow on the grass. Warm, funny, loving mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk in late April. A brick path with shadows of plane trees, street lamps just turning on. A young father (thin round glasses, light blue hoodie, track trousers, running shoes) bends forward, passing a short relay baton, sweat on his forehead. A mother in a sporty jacket reaches to take it. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands on a low stone edge with one arm raised like a referee. A small teddy poodle with orange patches chases its own shadow on the grass. Warm, funny, loving mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 18 · 爸爸的春季运动会（2024-04-30）
@@ -230,7 +230,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-18.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field in late April, red running track with white lane lines, colorful small flags fluttering around. A young father (thin round glasses, light blue hoodie, track trousers, one shoelace undone) runs toward the viewer, leaning forward, face flushed. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands behind the white line with both fists raised, mouth open, shouting. Parents, teachers and children around, slide and fresh green trees in the background, bright spring morning. Energetic, joyful, warm. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field in late April, red running track with white lane lines, colorful small flags fluttering around. A young father (thin round glasses, light blue hoodie, track trousers, one shoelace undone) runs toward the viewer, leaning forward, face flushed. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands behind the white line with both fists raised, mouth open, shouting. Parents, teachers and children around, slide and fresh green trees in the background, bright spring morning. Energetic, joyful, warm. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 19 · 立夏：称一称我有多重（2024-05-06）
@@ -240,7 +240,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-19.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small Chinese courtyard in early summer, brick ground dappled with leaf shadows. An old wooden steelyard scale hangs from an iron hook, a bamboo basket suspended from it. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), sits inside the basket, holding the rim, feet just off the ground, laughing. A Chinese grandmother (short grey hair, navy cardigan, beige apron) steadies the beam and slides the weight with one hand. A small square table nearby with a bowl of green broad beans, boiled eggs, and colorful braided egg pouches. Warm, funny, traditional mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small Chinese courtyard in early summer, brick ground dappled with leaf shadows. An old wooden steelyard scale hangs from an iron hook, a bamboo basket suspended from it. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), sits inside the basket, holding the rim, feet just off the ground, laughing. A Chinese grandmother (short grey hair, navy cardigan, beige apron) steadies the beam and slides the weight with one hand. A small square table nearby with a bowl of green broad beans, boiled eggs, and colorful braided egg pouches. Warm, funny, traditional mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 20 · 母亲节的早餐（2024-05-12）
@@ -250,7 +250,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-20.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen at dawn, pale cool light through the window. A young father (thin round glasses, light blue home clothes, apron) flips a fried egg with a spatula at the stove. A 5-year-old Chinese girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin askew, pajamas), stands on a low wooden stool, holding a hand-drawn card. The dining table has a glass of warm milk, two slices of toast, a small dish of tomato slices. Cozy, secretive, tender morning mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen at dawn, pale cool light through the window. A young father (thin round glasses, light blue home clothes, apron) flips a fried egg with a spatula at the stove. A 4-year-old Chinese girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin askew, pajamas), stands on a low wooden stool, holding a hand-drawn card. The dining table has a glass of warm milk, two slices of toast, a small dish of tomato slices. Cozy, secretive, tender morning mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 21 · 豆豆第一次去公园（2024-05-16）
@@ -260,7 +260,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-21.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese neighborhood park in May along a lakeside stone path, tall grass, willow branches touching the water. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds a leash and walks ahead. Beside him, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), walks with him. A small teddy poodle, white curly fur with orange patches and comma eyebrows, trots with nose almost to the ground, tail up. Ducks swim on the lake, benches and blossoming trees in the distance. Bright spring light, cheerful and lively. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese neighborhood park in May along a lakeside stone path, tall grass, willow branches touching the water. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds a leash and walks ahead. Beside him, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), walks with him. A small teddy poodle, white curly fur with orange patches and comma eyebrows, trots with nose almost to the ground, tail up. Ducks swim on the lake, benches and blossoming trees in the distance. Bright spring light, cheerful and lively. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 22 · 小满：麦子胖了（2024-05-20）
@@ -270,7 +270,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-22.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 23 · 蚕宝宝住进教室（2024-05-23）
@@ -280,7 +280,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-23.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May, sunlight slanting through the window. An open cardboard box on a table, lined with fresh mulberry leaves, a dozen tiny black silkworm hatchlings crawling or lifting their heads. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), hovers her hand above the box, one finger slightly extended, nervous and curious. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, smiling encouragingly. A small dish of washed, dried mulberry leaves nearby. Gentle, hushed, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May, sunlight slanting through the window. An open cardboard box on a table, lined with fresh mulberry leaves, a dozen tiny black silkworm hatchlings crawling or lifting their heads. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), hovers her hand above the box, one finger slightly extended, nervous and curious. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, smiling encouragingly. A small dish of washed, dried mulberry leaves nearby. Gentle, hushed, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 24 · 蚕宝宝蜕皮了（2024-05-27）
@@ -290,7 +290,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-24.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May. A cardboard box lined with mulberry leaves, one plump white silkworm resting on a leaf vein, its wrinkled old skin hanging behind it like a cast-off garment. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a small transparent ruler close, careful and fascinated. Beside her another girl with a bob and green hair clip sketches in a notebook. Deep green trees outside the window, soft light. Quiet, miraculous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May. A cardboard box lined with mulberry leaves, one plump white silkworm resting on a leaf vein, its wrinkled old skin hanging behind it like a cast-off garment. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a small transparent ruler close, careful and fascinated. Beside her another girl with a bob and green hair clip sketches in a notebook. Deep green trees outside the window, soft light. Quiet, miraculous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 25 · 六一节目排练（2024-05-29）
@@ -300,7 +300,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-25.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten activity room in late May, children's star drawings on the wall, colored dots marking positions on the floor. A dozen Chinese children in two rows, both arms raised overhead with open palms to make star shapes. At the far right of the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), performs carefully, a slightly stubborn look on her face. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), stands in front counting beats. An old speaker in the corner, a quiet boy watching. Cheerful, busy, funny mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten activity room in late May, children's star drawings on the wall, colored dots marking positions on the floor. A dozen Chinese children in two rows, both arms raised overhead with open palms to make star shapes. At the far right of the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), performs carefully, a slightly stubborn look on her face. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), stands in front counting beats. An old speaker in the corner, a quiet boy watching. Cheerful, busy, funny mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 26 · 六一：舞台上的小星星（2024-06-01）
@@ -310,7 +310,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-26.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium on Children's Day. Stage backdrop of a hand-painted starry sky with paper moon and stars. A dozen Chinese children in matching yellow T-shirts with star stickers stand in rows, both arms raised overhead. At the far right of the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, rosy painted cheeks, red lips), performs with a nervous bright smile. In the audience, a mother holds up a phone, a grandfather with a flat cap holds a camera. Warm stage light, joyful and a little nervous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium on Children's Day. Stage backdrop of a hand-painted starry sky with paper moon and stars. A dozen Chinese children in matching yellow T-shirts with star stickers stand in rows, both arms raised overhead. At the far right of the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, rosy painted cheeks, red lips), performs with a nervous bright smile. In the audience, a mother holds up a phone, a grandfather with a flat cap holds a camera. Warm stage light, joyful and a little nervous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 27 · 端午：艾草、粽子和龙舟（2024-06-10）
@@ -320,7 +320,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-27.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy cardigan, beige apron) folds a leaf into a funnel and fills it with rice. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy cardigan, beige apron) folds a leaf into a funnel and fills it with rice. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 28 · 父亲节的礼物（2024-06-16）
@@ -330,7 +330,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-28.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home entryway in early morning light. A young father (thin round glasses, light blue home clothes) crouches on a small mat, holding an old pair of running shoes with worn uppers, now laced with brand-new dark blue shoelaces tied in a slightly crooked bow. Beside him stands a 5-year-old girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin, pajamas), smiling at him. A hand-drawn card rests on the shoe cabinet. Quiet, warm, wordless emotion. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home entryway in early morning light. A young father (thin round glasses, light blue home clothes) crouches on a small mat, holding an old pair of running shoes with worn uppers, now laced with brand-new dark blue shoelaces tied in a slightly crooked bow. Beside him stands a 4-year-old girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin, pajamas), smiling at him. A hand-drawn card rests on the shoe cabinet. Quiet, warm, wordless emotion. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 29 · 夏至：最长的一天（2024-06-21）
@@ -340,7 +340,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-29.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 30 · 大班哥哥姐姐毕业了（2024-06-25）
@@ -350,7 +350,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-30.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium in late June, colorful balloons and a plain red banner on the wall. On stage, about twenty older Chinese children wear black paper graduation caps with colored tassels, singing together. In the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a paper flower and looks up at the stage. A beam of light falls from a side window. Warm, slightly wistful, hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium in late June, colorful balloons and a plain red banner on the wall. On stage, about twenty older Chinese children wear black paper graduation caps with colored tassels, singing together. In the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a paper flower and looks up at the stage. A beam of light falls from a side window. Warm, slightly wistful, hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 31 · 豆豆走丢了（2024-06-27）
@@ -360,7 +360,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-31.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 5-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 4-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 32 · 把窗台擦干净（2024-06-28）
@@ -370,7 +370,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-32.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late June, bright sunlight. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt, sleeves rolled up), stands on a low wooden stool wiping the windowsill with a cloth, leaving shining wet streaks. On the sill: small paper boxes with white silk cocoons, clean yogurt cups, a pot of bean seedlings. A bucket of slightly cloudy water on the floor. Other children sorting toys and books in the background. Warm, busy, a little nostalgic mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late June, bright sunlight. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt, sleeves rolled up), stands on a low wooden stool wiping the windowsill with a cloth, leaving shining wet streaks. On the sill: small paper boxes with white silk cocoons, clean yogurt cups, a pot of bean seedlings. A bucket of slightly cloudy water on the floor. Other children sorting toys and books in the background. Warm, busy, a little nostalgic mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 33 · 暑假计划单（2024-07-01）
@@ -380,7 +380,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-33.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese dining table on a bright summer afternoon. A large white sheet with hand-ruled grid boxes, crooked handwriting and small drawings of a sun and a swimming pool. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), kneels on a chair, holding a colored pen, writing. A small teddy poodle with white curly fur and orange patches stands at the table edge, one front paw on the corner of the paper, leaving a faint paw print. A mother sharpens a pencil, a father holds a glass of water. Warm, domestic, cheerful mood, no readable text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese dining table on a bright summer afternoon. A large white sheet with hand-ruled grid boxes, crooked handwriting and small drawings of a sun and a swimming pool. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), kneels on a chair, holding a colored pen, writing. A small teddy poodle with white curly fur and orange patches stands at the table edge, one front paw on the corner of the paper, leaving a faint paw print. A mother sharpens a pencil, a father holds a glass of water. Warm, domestic, cheerful mood, no readable text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 34 · 夏夜里的星星（2024-07-03）
@@ -390,7 +390,7 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-34.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound on a summer night, deep blue-black sky with a few faint stars. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), stands in an open paved area holding a small silver flashlight with both hands, its beam slanting up into the sky, tiny dust motes visible in the light. Her father (thin round glasses, light blue short sleeves) sits on a stone bench nearby, looking up. A small pool of light on the ground, a few lit windows in the distance. Quiet, dreamy, intimate mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound on a summer night, deep blue-black sky with a few faint stars. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), stands in an open paved area holding a small silver flashlight with both hands, its beam slanting up into the sky, tiny dust motes visible in the light. Her father (thin round glasses, light blue short sleeves) sits on a stone bench nearby, looking up. A small pool of light on the ground, a few lit windows in the distance. Quiet, dreamy, intimate mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 
 ### 35 · 再见，中班（2024-07-05）
@@ -400,6 +400,6 @@ Warm original children's picture-book illustration, soft gouache and colored-pen
 - 建议尺寸：1024 × 768（4:3），输出 raw-images/generated/story-35.png
 
 ```text
-Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
+Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.
 ```
 

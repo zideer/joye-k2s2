@@ -2,7 +2,7 @@ export default {
   id: 32,
   title: '把窗台擦干净',
   date: '2024-06-28',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'school',
   keywords: ['大扫除', '窗台', '抹布', '蚕茧', '收拾'],
@@ -13,7 +13,7 @@ export default {
     alt: '教室里，佳宜站在小凳子上用抹布擦窗台，窗台上摆着一排小盒子和一盆豆苗，阳光透进来，水痕亮亮的',
     description:
       '六月末的教室，阳光很好。佳宜站在一张矮木凳上，手里攥着一块抹布，正在擦窗台，窗台上留下一道一道湿亮的水痕。窗台上摆着几只装着白色蚕茧的小纸盒、一排洗干净的酸奶盒和一盆豆苗。地上有一只水桶，水有点浑。其他孩子在收拾玩具和图书。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late June, bright sunlight. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt, sleeves rolled up), stands on a low wooden stool wiping the windowsill with a cloth, leaving shining wet streaks. On the sill: small paper boxes with white silk cocoons, clean yogurt cups, a pot of bean seedlings. A bucket of slightly cloudy water on the floor. Other children sorting toys and books in the background. Warm, busy, a little nostalgic mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late June, bright sunlight. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt, sleeves rolled up), stands on a low wooden stool wiping the windowsill with a cloth, leaving shining wet streaks. On the sill: small paper boxes with white silk cocoons, clean yogurt cups, a pot of bean seedlings. A bucket of slightly cloudy water on the floor. Other children sorting toys and books in the background. Warm, busy, a little nostalgic mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '学期快结束了，米老师说：“今天大扫除。”',
@@ -130,7 +130,7 @@ export default {
     '“窗台上有你小班时候的画。”她说，“墙角有你们量的身高线。门后面有贴过贴纸的痕迹。这些都是记得。”',
     '我低头看手里那张小纸片。',
     '圆圆的头，两根棍子的手，头上一个尖尖的东西。',
-    '那是四岁的我，藏在这条缝里，等了两年。',
+    '那是三岁的我，藏在这条缝里，等了快一年。',
     '放学的时候，我一手抱着豆苗，一手拿着画本。',
     '走到门口，我又回头看了一眼窗台。',
     '夕阳照进来，把窗台照得亮亮的。',
@@ -147,7 +147,7 @@ export default {
       },
       {
         name: '让一件旧东西跳出来',
-        example: '“缝里有一张纸片，卷着，已经发黄了。”“那是四岁的我，藏在这条缝里，等了两年。”',
+        example: '“缝里有一张纸片，卷着，已经发黄了。”“那是三岁的我，藏在这条缝里，等了快一年。”',
         note: '收拾东西时发现旧物，是最好的“回忆开关”。让它自己跳出来，别硬塞。'
       },
       {

@@ -2,7 +2,7 @@ export default {
   id: 23,
   title: '蚕宝宝住进教室',
   date: '2024-05-23',
-  age: '5 岁 1 个月',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'school',
   keywords: ['蚕宝宝', '桑叶', '蚁蚕', '值日', '害怕'],
@@ -13,7 +13,7 @@ export default {
     alt: '教室的桌上放着一个铺着桑叶的纸盒，十几条小黑蚕趴在叶子上，佳宜的手停在盒子上方，指尖微微伸出，米老师在旁边笑着看她',
     description:
       '五月末的教室，阳光从窗口斜进来。桌上放着一只敞开的纸盒，盒底铺着几片新鲜的桑叶，叶子上有十几条黑黑的、细小的蚁蚕，有的在爬，有的抬着头。佳宜的手悬在盒子上方，食指伸出一点，脸上有点紧张又有点好奇。米老师（高马尾、米白开衫、向日葵胸针）蹲在旁边，笑着看她。桌角放着一小碟洗好擦干的桑叶。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May, sunlight slanting through the window. An open cardboard box on a table, lined with fresh mulberry leaves, a dozen tiny black silkworm hatchlings crawling or lifting their heads. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), hovers her hand above the box, one finger slightly extended, nervous and curious. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, smiling encouragingly. A small dish of washed, dried mulberry leaves nearby. Gentle, hushed, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May, sunlight slanting through the window. An open cardboard box on a table, lined with fresh mulberry leaves, a dozen tiny black silkworm hatchlings crawling or lifting their heads. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), hovers her hand above the box, one finger slightly extended, nervous and curious. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, smiling encouragingly. A small dish of washed, dried mulberry leaves nearby. Gentle, hushed, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '今天早上，米老师抱着一个纸盒进了教室。',

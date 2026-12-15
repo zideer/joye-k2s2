@@ -2,7 +2,7 @@ export default {
   id: 30,
   title: '大班哥哥姐姐毕业了',
   date: '2024-06-25',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['毕业', '大班', '典礼', '纸飞机', '明年'],
@@ -13,7 +13,7 @@ export default {
     alt: '幼儿园小礼堂里，大班的孩子戴着纸做的小方帽站在台上唱歌，台下中班的孩子举着纸花，佳宜站在最前面仰头看',
     description:
       '六月末的幼儿园小礼堂，墙上挂着彩色气球和一条红布横幅（不写字）。台上站着二十几个大班孩子，头戴黑色纸做的小方帽，帽穗是彩色的，正在唱歌。台下第一排，佳宜和几个中班孩子举着纸折的花，仰头看着台上。礼堂的光不算亮，有一束光从侧面的窗户照进来。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium in late June, colorful balloons and a plain red banner on the wall. On stage, about twenty older Chinese children wear black paper graduation caps with colored tassels, singing together. In the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a paper flower and looks up at the stage. A beam of light falls from a side window. Warm, slightly wistful, hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small kindergarten auditorium in late June, colorful balloons and a plain red banner on the wall. On stage, about twenty older Chinese children wear black paper graduation caps with colored tassels, singing together. In the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a paper flower and looks up at the stage. A beam of light falls from a side window. Warm, slightly wistful, hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十五日，大班毕业。',

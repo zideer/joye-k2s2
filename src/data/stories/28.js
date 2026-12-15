@@ -2,7 +2,7 @@ export default {
   id: 28,
   title: '父亲节的礼物',
   date: '2024-06-16',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 4,
   category: 'family',
   keywords: ['父亲节', '鞋带', '礼物', '爸爸', '运动会'],
@@ -13,7 +13,7 @@ export default {
     alt: '家门口的鞋柜旁，爸爸蹲在地上，手里拿着一双旧跑鞋，鞋上换上了崭新的深蓝色鞋带，佳宜站在旁边笑着看他',
     description:
       '清晨的家门口，鞋柜旁铺着一小块地垫。爸爸（细框圆眼镜、浅蓝家居服）蹲在地上，双手捧着一双旧跑鞋，鞋面有些磨白，鞋带换成了崭新的深蓝色，系成一个有点歪的蝴蝶结。佳宜站在旁边，穿着睡裙，头发还没梳，笑着看他。鞋柜上放着一张孩子画的卡片。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home entryway in early morning light. A young father (thin round glasses, light blue home clothes) crouches on a small mat, holding an old pair of running shoes with worn uppers, now laced with brand-new dark blue shoelaces tied in a slightly crooked bow. Beside him stands a 5-year-old girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin, pajamas), smiling at him. A hand-drawn card rests on the shoe cabinet. Quiet, warm, wordless emotion. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home entryway in early morning light. A young father (thin round glasses, light blue home clothes) crouches on a small mat, holding an old pair of running shoes with worn uppers, now laced with brand-new dark blue shoelaces tied in a slightly crooked bow. Beside him stands a 4-year-old girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin, pajamas), smiling at him. A hand-drawn card rests on the shoe cabinet. Quiet, warm, wordless emotion. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '父亲节是六月十六日。',

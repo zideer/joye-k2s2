@@ -2,7 +2,7 @@ export default {
   id: 27,
   title: '端午：艾草、粽子和龙舟',
   date: '2024-06-10',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 4,
   category: 'culture',
   keywords: ['端午', '艾草', '粽子', '五彩绳', '龙舟'],
@@ -13,7 +13,7 @@ export default {
     alt: '端午的厨房里，奶奶在包粽子，桌上摆着泡好的糯米、红枣和一叠青绿色的粽叶，佳宜手里拿着一只包歪了的粽子',
     description:
       '端午上午的厨房，桌上摆着一大盆泡好的糯米、一碗红枣、一叠洗好的青绿粽叶和一卷棉线。奶奶（花白短发、藏蓝开衫、米色围裙）双手把粽叶折成漏斗，正在装米。佳宜手里拿着一只包歪了的粽子，米从角上漏出来。门框上挂着一束艾草和菖蒲。灶上的大锅冒着白汽。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy cardigan, beige apron) folds a leaf into a funnel and fills it with rice. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy cardigan, beige apron) folds a leaf into a funnel and fills it with rice. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '端午节的早上，我一开门，就闻到了一股味道。',

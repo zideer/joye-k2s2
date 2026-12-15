@@ -18,7 +18,7 @@ const hero = () => `
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班 · 2023—2024 学年下学期</p>
       <h1 class="hero__title">你好，春天！<br /><span class="hero__name">我是于佳宜。</span></h1>
-      <p class="hero__subtitle">这个学期，家里来了一只叫豆豆的小狗，幼儿园里有一篮需要照顾的蛋宝宝。我们在春分立鸡蛋，在谷雨种豆子，在运动会上看爸爸跑完最后一棒。四岁半的问题还没问完，我已经五岁了。</p>
+      <p class="hero__subtitle">这个学期，家里来了一只叫豆豆的小狗，幼儿园里有一篮需要照顾的蛋宝宝。我们在春分立鸡蛋，在谷雨种豆子，在运动会上看爸爸跑完最后一棒。三岁半的问题还没问完，我先掉了一颗牙。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从开学那天读起</a>
         <a class="button button--ghost" href="#/characters">${icon('user')} 认识我的朋友们</a>
@@ -46,7 +46,7 @@ const hero = () => `
       <div class="hero__quote">
         ${icon('quote')}
         <p>“春天长一寸，我也长一寸。”</p>
-        <span>—— 于佳宜，4 岁 10 个月</span>
+        <span>—— 于佳宜，3 岁 7 个月</span>
       </div>
     </div>
   </section>
@@ -59,8 +59,8 @@ const semesterIntro = () => `
     <p class="semester-intro__lead">2024 年 2 月 26 日到 7 月 5 日。开学时，教室里还贴着过年的红窗花；放假前，我已经学会牵着豆豆的绳子走路。中间隔着的，是 35 个普通又不太普通的日子。</p>
     <div class="semester-intro__meta">
       <div><span>时间</span><p>2024 年 2 月 — 7 月</p></div>
-      <div><span>年龄</span><p>4 岁 10 个月 → 5 岁 2 个月</p></div>
-      <div><span>家里的变化</span><p>豆豆来了 · 我五岁了</p></div>
+      <div><span>年龄</span><p>3 岁 7 个月 → 3 岁 11 个月</p></div>
+      <div><span>家里的变化</span><p>豆豆来了 · 我掉牙了</p></div>
       <div><span>大事件</span><p>护蛋活动 · 春季运动会 · 六一演出</p></div>
     </div>
   </section>
@@ -72,13 +72,13 @@ const joyeIntro = () => {
     <section class="section intro" id="joye">
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>日记的主人</p>
-        <h2>一个快五岁的小女孩，开始学着照顾别人</h2>
+        <h2>一个开始换牙的小女孩，学着照顾别人</h2>
         <p>她喜欢豆豆、蛋宝宝和窗台上的蚕。她会给妈妈做早餐，会蹲下来陪难过的朋友，也会在豆豆走丢的那个傍晚，一声一声地喊它的名字。</p>
       </div>
       <div class="intro__grid">
         <figure class="intro__portrait">
           <img src="${asset(joye.image)}" alt="${escapeHTML(joye.alt)}" width="900" height="1200" loading="lazy" />
-          <figcaption>于佳宜 · Joye · 4 岁 10 个月 → 5 岁 2 个月</figcaption>
+          <figcaption>于佳宜 · Joye · 3 岁 7 个月 → 3 岁 11 个月</figcaption>
         </figure>
         <div class="intro__copy">
           <span class="tag" style="--tag-color:${joye.color};--tag-soft:${joye.soft}">${joye.badge}</span>
@@ -473,7 +473,7 @@ const entryTimeline = () => {
     { date: '2024-03-26', title: '蛋宝宝住进我的口袋', text: '米老师抱来一篮生鸡蛋，说这三天我们当爸爸妈妈。', href: '#/stories/9' },
     { date: '2024-03-28', title: '方嘉桐的蛋宝宝碎了', text: '一摊蛋黄在瓷砖上摊开，像一个小小的太阳。', href: '#/stories/11' },
     { date: '2024-04-04', title: '清明：青团、风筝和一场小雨', text: '爷爷说，清明总要下雨，替人把想念洗一洗。', href: '#/stories/13' },
-    { date: '2024-04-21', title: '我五岁了', text: '门框上多了一道新线，五厘米。', href: '#/stories/16' },
+    { date: '2024-04-21', title: '门框上的新线', text: '门框上多了一道新线，五厘米。', href: '#/stories/16' },
     { date: '2024-04-30', title: '爸爸的春季运动会', text: '鞋带开了，他没有停下来。', href: '#/stories/18' },
     { date: '2024-06-01', title: '六一：舞台上的小星星', text: '在台下的人群里，我找到了妈妈。', href: '#/stories/26' },
     { date: '2024-07-05', title: '再见，中班', text: '成长册的最后一页是空白的，米老师说留给大班。', href: '#/stories/35' }
@@ -483,7 +483,7 @@ const entryTimeline = () => {
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>这个学期的时间线</p>
         <h2>从“豆豆来了”，到“再见，中班”</h2>
-        <p>一个四岁十个月的小孩，走过一个春天和一个开头很热的夏天。</p>
+        <p>一个三岁多的小孩，走过一个春天和一个开头很热的夏天。</p>
       </div>
       <ol class="timeline">
         ${milestones
@@ -510,7 +510,7 @@ const philosophy = () => `
     <div class="philosophy__intro">
       <p class="eyebrow"><span class="eyebrow__line"></span>亲子共读理念</p>
       <h2>我们想写的，不是“完美小孩”</h2>
-      <p>佳宜会舍不得一只蛋宝宝，会在朋友难过时先笑了一下、后来又去道歉，会在豆豆走丢的傍晚哭得说不出话。故事不急着讲道理，只把一个快五岁的小孩的一天认真记录下来，给大人留一把一起聊天的椅子。</p>
+      <p>佳宜会舍不得一只蛋宝宝，会在朋友难过时先笑了一下、后来又去道歉，会在豆豆走丢的傍晚哭得说不出话。故事不急着讲道理，只把一个三岁多的小孩的一天认真记录下来，给大人留一把一起聊天的椅子。</p>
       <a class="text-link" href="#/about">读完整的创作手记 ${icon('arrowRight')}</a>
     </div>
     <div class="principles">
@@ -521,7 +521,7 @@ const philosophy = () => `
       </article>
       <article class="principle-card">
         <span class="principle-card__icon">${icon('leaf')}</span>
-        <h3>从五岁小孩的小事出发</h3>
+        <h3>从一个小小孩的小事出发</h3>
         <p>一只狗学会坐下、一个蛋壳碎在地上、一根没有系好的鞋带。成长很少惊天动地，它更多藏在一个下午、一句“我吃一口，看它一眼”里。</p>
       </article>
       <article class="principle-card">

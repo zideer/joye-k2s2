@@ -2,7 +2,7 @@ export default {
   id: 8,
   title: '春分：白天和黑夜一样长',
   date: '2024-03-20',
-  age: '4 岁 10 个月',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'season',
   keywords: ['春分', '立蛋', '影子', '白天黑夜', '爷爷'],

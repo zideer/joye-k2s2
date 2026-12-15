@@ -2,7 +2,7 @@ export default {
   id: 35,
   title: '再见，中班',
   date: '2024-07-05',
-  age: '5 岁 2 个月',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'growth',
   keywords: ['最后一天', '成长册', '中班', '告别', '大班'],
@@ -13,7 +13,7 @@ export default {
     alt: '教室的窗边，佳宜坐在小椅子上翻一本手工装订的成长册，米老师蹲在她旁边，手指着其中一页',
     description:
       '七月初的教室，窗外的树叶绿得很浓。佳宜坐在小椅子上，膝盖上摊着一本手工装订的小册子，封面画着星星和一棵小树，里面贴着照片和画。米老师（高马尾、米白开衫、向日葵胸针）蹲在她旁边，手指着其中一页，笑着说话。桌上放着几块切好的西瓜。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '七月五日，中班最后一天。',
@@ -74,7 +74,7 @@ export default {
     '“于佳宜：把步子放慢的人。”',
     '我站起来，接过册子。',
     '封面是深蓝色的，上面贴着一颗金色的星星——和我六一那天胸前贴的一样。',
-    '封面上写着：中一班 · 于佳宜 · 五岁。',
+    '封面上写着：中一班 · 于佳宜 · 快四岁。',
     '我坐下来，翻开第一页。',
     '第一页是一张照片。',
     '照片上是一个小女孩，站在教室门口，头发有点乱，背着一个姜黄色的小书包，眼睛睁得很大。',
@@ -126,7 +126,7 @@ export default {
     '豆豆走在我左边，绳子松松的，垂成一个小小的弧。',
     '太阳很大。影子在脚下，短短的。',
     '我在心里数了数这个学期：',
-    '一只小狗。三天的蛋宝宝。一条蚕。一棵桂花树。一场运动会。一个五岁的生日。',
+    '一只小狗。三天的蛋宝宝。一条蚕。一棵桂花树。一场运动会。一道门框上的新线。',
     '一片星星。',
     '数完了，我抬起头。',
     '暑假在前面。它很亮，很空，像成长册的最后一页。'

@@ -15,7 +15,7 @@ export const site = {
   baseUrl: 'https://zideer.github.io/joye-k2s2',
   repoName: 'joye-k2s2',
   copyrightYear: 2024,
-  ageRange: '4—5 岁 · 亲子共读',
+  ageRange: '3—5 岁 · 亲子共读',
   theme: '春天长一寸，我也长一寸。',
   motto: '你好，春天！我是于佳宜。'
 };

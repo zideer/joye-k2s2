@@ -2,7 +2,7 @@ export default {
   id: 20,
   title: '母亲节的早餐',
   date: '2024-05-12',
-  age: '5 岁 1 个月',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'family',
   keywords: ['母亲节', '早餐', '煎蛋', '卡片', '妈妈'],
@@ -13,7 +13,7 @@ export default {
     alt: '清晨的厨房，佳宜踩着小板凳在灶台边看爸爸煎蛋，桌上摆着一杯牛奶、两片吐司和一张画着画的小卡片',
     description:
       '清晨的家中厨房，窗外的天刚泛白，光线偏冷。爸爸（细框圆眼镜、浅蓝家居服、围裙）站在灶台前，用锅铲翻一个边缘焦黄的煎蛋。佳宜踩在一张矮木凳上，穿着睡裙，头发乱着，黄色星星发卡斜在一边，手里捏着一张手绘的卡片。餐桌上摆着一杯热牛奶、两片烤吐司、一小碟番茄。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen at dawn, pale cool light through the window. A young father (thin round glasses, light blue home clothes, apron) flips a fried egg with a spatula at the stove. A 5-year-old Chinese girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin askew, pajamas), stands on a low wooden stool, holding a hand-drawn card. The dining table has a glass of warm milk, two slices of toast, a small dish of tomato slices. Cozy, secretive, tender morning mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen at dawn, pale cool light through the window. A young father (thin round glasses, light blue home clothes, apron) flips a fried egg with a spatula at the stove. A 4-year-old Chinese girl, Joye (messy shoulder-length wavy black hair, yellow star hairpin askew, pajamas), stands on a low wooden stool, holding a hand-drawn card. The dining table has a glass of warm milk, two slices of toast, a small dish of tomato slices. Cozy, secretive, tender morning mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '母亲节是五月十二日。',

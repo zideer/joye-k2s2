@@ -2,7 +2,7 @@ export default {
   id: 5,
   title: '妈妈的三八节',
   date: '2024-03-08',
-  age: '4 岁 10 个月',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'family',
   keywords: ['三八节', '妈妈', '奶奶', '纸花', '等待'],

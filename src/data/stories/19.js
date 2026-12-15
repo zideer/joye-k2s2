@@ -2,7 +2,7 @@ export default {
   id: 19,
   title: '立夏：称一称我有多重',
   date: '2024-05-06',
-  age: '5 岁',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'culture',
   keywords: ['立夏', '称人', '斗蛋', '蚕豆饭', '奶奶'],
@@ -13,7 +13,7 @@ export default {
     alt: '老屋的院子里，奶奶提着一杆老秤，佳宜坐在秤钩下挂着的竹篮里，两只脚悬着，旁边的小桌上摆着一碗蚕豆和一盆彩线编的蛋兜',
     description:
       '立夏午后的小院，砖地上有树影。一杆木杆老秤挂在铁钩上，秤钩垂下一只竹篮，佳宜坐在篮子里，两只手抓着篮沿，脚离地一点。奶奶（花白短发、藏蓝开衫、米色围裙）一手扶秤杆，一手挪秤砣。旁边的小方桌上摆着一碗青绿蚕豆、几只煮鸡蛋，还有彩线编的小蛋兜。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small Chinese courtyard in early summer, brick ground dappled with leaf shadows. An old wooden steelyard scale hangs from an iron hook, a bamboo basket suspended from it. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), sits inside the basket, holding the rim, feet just off the ground, laughing. A Chinese grandmother (short grey hair, navy cardigan, beige apron) steadies the beam and slides the weight with one hand. A small square table nearby with a bowl of green broad beans, boiled eggs, and colorful braided egg pouches. Warm, funny, traditional mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a small Chinese courtyard in early summer, brick ground dappled with leaf shadows. An old wooden steelyard scale hangs from an iron hook, a bamboo basket suspended from it. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow dress), sits inside the basket, holding the rim, feet just off the ground, laughing. A Chinese grandmother (short grey hair, navy cardigan, beige apron) steadies the beam and slides the weight with one hand. A small square table nearby with a bowl of green broad beans, boiled eggs, and colorful braided egg pouches. Warm, funny, traditional mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '五月六日，立夏。',

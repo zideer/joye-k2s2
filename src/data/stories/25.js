@@ -2,7 +2,7 @@ export default {
   id: 25,
   title: '六一节目排练',
   date: '2024-05-29',
-  age: '5 岁 1 个月',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['六一', '排练', '小星星', '站位', '米老师'],
@@ -13,7 +13,7 @@ export default {
     alt: '幼儿园的活动室里，十几个孩子排成两排练舞，佳宜站在最边上，双手举过头顶做成星星的样子，米老师在前面打拍子',
     description:
       '五月末的活动室，墙上贴着孩子们画的星星，地上有彩色的圆点标记站位。十几个孩子排成两排，双手举过头顶，手掌张开做成星星的形状。佳宜站在第一排最右边，动作认真，脸上有点不服气。米老师站在前面，边数拍子边示范。角落里有一台旧音响，李文允站在旁边看着。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten activity room in late May, children's star drawings on the wall, colored dots marking positions on the floor. A dozen Chinese children in two rows, both arms raised overhead with open palms to make star shapes. At the far right of the front row, a 5-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), performs carefully, a slightly stubborn look on her face. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), stands in front counting beats. An old speaker in the corner, a quiet boy watching. Cheerful, busy, funny mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten activity room in late May, children's star drawings on the wall, colored dots marking positions on the floor. A dozen Chinese children in two rows, both arms raised overhead with open palms to make star shapes. At the far right of the front row, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), performs carefully, a slightly stubborn look on her face. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), stands in front counting beats. An old speaker in the corner, a quiet boy watching. Cheerful, busy, funny mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六一快到了。',

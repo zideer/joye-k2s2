@@ -2,7 +2,7 @@ export default {
   id: 17,
   title: '运动会前的练习',
   date: '2024-04-26',
-  age: '5 岁',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'family',
   keywords: ['运动会', '爸爸', '接力棒', '练习', '小区'],
@@ -13,7 +13,7 @@ export default {
     alt: '小区傍晚的砖路上，爸爸弯着腰把接力棒递到妈妈手里，佳宜站在旁边举着手当裁判，豆豆在草地上追着自己的影子',
     description:
       '傍晚的小区，砖铺的小路上落着梧桐树影，路灯刚亮。爸爸（细框圆眼镜、浅蓝连帽衫、运动裤、跑鞋）弯着腰，把一根短短的接力棒递出去，额头上有一层汗。妈妈穿着运动外套，手伸出去接。佳宜站在路边的石沿上，一只手举得高高的当裁判。豆豆在草地上追自己的影子，尾巴摇成一片。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk in late April. A brick path with shadows of plane trees, street lamps just turning on. A young father (thin round glasses, light blue hoodie, track trousers, running shoes) bends forward, passing a short relay baton, sweat on his forehead. A mother in a sporty jacket reaches to take it. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands on a low stone edge with one arm raised like a referee. A small teddy poodle with orange patches chases its own shadow on the grass. Warm, funny, loving mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk in late April. A brick path with shadows of plane trees, street lamps just turning on. A young father (thin round glasses, light blue hoodie, track trousers, running shoes) bends forward, passing a short relay baton, sweat on his forehead. A mother in a sporty jacket reaches to take it. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands on a low stone edge with one arm raised like a referee. A small teddy poodle with orange patches chases its own shadow on the grass. Warm, funny, loving mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '星期一，米老师在班级群里发了一条通知。',

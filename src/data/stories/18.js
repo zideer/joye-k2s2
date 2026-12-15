@@ -2,7 +2,7 @@ export default {
   id: 18,
   title: '爸爸的春季运动会',
   date: '2024-04-30',
-  age: '5 岁',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'family',
   keywords: ['春季运动会', '爸爸', '接力赛', '加油', '最后一名'],
@@ -13,7 +13,7 @@ export default {
     alt: '春天的幼儿园操场，彩旗在风里飘，爸爸穿着浅蓝连帽衫在跑道上奔跑，佳宜站在跑道外的人群前，两只手举得高高的',
     description:
       '四月末的幼儿园操场，红色的塑胶跑道，白色的分道线，周围插着一圈彩色小旗。爸爸（细框圆眼镜、浅蓝连帽衫、运动裤）正在跑，身体前倾，脸有点红，一只鞋的鞋带松开了。佳宜站在跑道外的石灰线后，两只手举在胸前，嘴张开在喊。周围是家长、老师和小朋友，远处是滑梯和刚长满叶子的树。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field in late April, red running track with white lane lines, colorful small flags fluttering around. A young father (thin round glasses, light blue hoodie, track trousers, one shoelace undone) runs toward the viewer, leaning forward, face flushed. A 5-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands behind the white line with both fists raised, mouth open, shouting. Parents, teachers and children around, slide and fresh green trees in the background, bright spring morning. Energetic, joyful, warm. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten sports field in late April, red running track with white lane lines, colorful small flags fluttering around. A young father (thin round glasses, light blue hoodie, track trousers, one shoelace undone) runs toward the viewer, leaning forward, face flushed. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, yellow sweater), stands behind the white line with both fists raised, mouth open, shouting. Parents, teachers and children around, slide and fresh green trees in the background, bright spring morning. Energetic, joyful, warm. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '四月三十日，春季运动会。',
