@@ -9,11 +9,11 @@ export default {
   summary:
     '端午这天，奶奶在门口挂了一束艾草，整个楼道都是苦香。她教我包粽子，我包的三个全都漏了米。中午吃粽子，豆豆闻了闻，打了一个很响的喷嚏。下午我们看龙舟，鼓声隔着电视都听得见。',
   cover: {
-    src: '',
+    src: 'images/stories/27.webp',
     alt: '端午的厨房里，奶奶在包粽子，桌上摆着泡好的糯米、红枣和一叠青绿色的粽叶，佳宜手里拿着一只包歪了的粽子',
     description:
       '端午上午的厨房，桌上摆着一大盆泡好的糯米、一碗红枣、一叠洗好的青绿粽叶和一卷棉线。奶奶（花白短发、藏蓝开衫、米色围裙）双手把粽叶折成漏斗，正在装米。佳宜手里拿着一只包歪了的粽子，米从角上漏出来。门框上挂着一束艾草和菖蒲。灶上的大锅冒着白汽。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy cardigan, beige apron) folds a leaf into a funnel and fills it with rice. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese home kitchen on Duanwu festival morning. A big basin of soaked glutinous rice, a bowl of red dates, a stack of fresh green reed leaves and a spool of cotton thread on the table. A Chinese grandmother (short grey hair, navy short-sleeved blouse, beige apron) folds a leaf into a funnel and fills it with rice. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow short-sleeved shirt), holds a crookedly wrapped zongzi with rice leaking from one corner, looking rueful. A bundle of mugwort and calamus hangs by the door, steam rising from a large pot. Warm, fragrant, cozy mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '端午节的早上，我一开门，就闻到了一股味道。',

@@ -9,11 +9,11 @@ export default {
   summary:
     '蚕宝宝一天比一天胖。它们趴在叶子上不动的时候，是在“眠”，眠完了就蜕皮。米老师说，一条蚕一生要蜕四次皮。我们用尺子量它们，用画本记它们的长度。有一条蚕蜕皮蜕了一半，旧皮挂在身后，像一件小了的衣服。',
   cover: {
-    src: '',
+    src: 'images/stories/24.webp',
     alt: '教室的桌上，一只胖胖的白蚕趴在桑叶边，身后挂着皱皱的旧皮，佳宜拿着一把透明小尺子在旁边量，杜一菲在本子上画',
     description:
       '五月末的教室，桌上放着一只铺满桑叶的纸盒。一条已经长得白白胖胖的蚕趴在叶脉上，身后的旧皮皱成一团，像褪下的衣裳。佳宜手里拿着一把透明的小尺子，小心翼翼地靠近。杜一菲坐在旁边，膝盖上摊着画本，正在画。窗外的树已经绿得很浓了。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May. A cardboard box lined with mulberry leaves, one plump white silkworm resting on a leaf vein, its wrinkled old skin hanging behind it like a cast-off garment. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a small transparent ruler close, careful and fascinated. Beside her another girl with a bob and green hair clip sketches in a notebook. Deep green trees outside the window, soft light. Quiet, miraculous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in late May. A cardboard box lined with mulberry leaves, one plump white silkworm resting on a leaf vein, its wrinkled old skin hanging behind it like a cast-off garment. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow short-sleeved shirt), holds a small transparent ruler close, careful and fascinated. Beside her another girl with a bob and green hair clip sketches in a notebook. Deep green trees outside the window, soft light. Quiet, miraculous mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '蚕宝宝长得很快。',

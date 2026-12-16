@@ -9,11 +9,11 @@ export default {
   summary:
     '小满这天，米老师抱来一束麦穗。麦粒刚刚饱满，还没硬，嚼一嚼会流出一股白白的浆。她说，小满的意思是“差不多满了，可还没有全满”。晚上奶奶煮了麦仁粥，我一边喝，一边想着那束金黄的麦子。',
   cover: {
-    src: '',
+    src: 'images/stories/22.webp',
     alt: '教室的窗边，桌上摆着一束带芒的麦穗，佳宜低头在手心里搓麦粒，米老师在她旁边笑着看，桌上还有一小碗麦仁粥',
     description:
       '五月教室的窗边，阳光很好。木桌上放着一束金黄的麦穗，麦芒细长，微微发亮。佳宜双手捧着几颗麦粒，低头看着手心，桌上散着一小堆麦壳和麦粒。米老师（高马尾、米白开衫、向日葵胸针）弯下腰，指着麦穗给她看。旁边一只小碗里盛着淡褐色的麦仁粥，冒着一点热气。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a sunny kindergarten classroom windowsill in late May. On a wooden table lies a bundle of golden wheat ears with long awns, small grains and husks scattered around. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow short-sleeved shirt), holds a few wheat grains in her cupped hands, looking down at them. A young teacher, Miss Mi (high ponytail, cream cotton cardigan, sunflower pin), bends beside her, pointing at the wheat ear. A small bowl of wheat porridge steams faintly. Golden, warm, curious mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '五月二十一日，小满。',

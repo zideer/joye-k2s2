@@ -9,11 +9,11 @@ export default {
   summary:
     '夏至是一年里白天最长的一天。晚上七点半，天还亮着，我在楼下跳绳，影子被拉得很长。爷爷搬了小凳子在树下乘凉，说从明天起，夜晚会一天比一天长。我忽然想起春分那天，白天和黑夜握过手。',
   cover: {
-    src: '',
+    src: 'images/stories/29.webp',
     alt: '夏至傍晚的小区，天还很亮，佳宜在砖路上跳绳，影子被夕阳拉得很长，爷爷坐在树下的绿色小马扎上摇蒲扇',
     description:
       '夏至傍晚的小区，天是浅浅的橘粉色，太阳还没落。砖路上，佳宜在跳绳，绳子甩成一圈模糊的弧，她的影子被拉得很长很长，一直伸到路边。爷爷（花白短发、旧鸭舌帽、军绿色外套）坐在梧桐树下的绿色帆布小马扎上，一手摇蒲扇，脚边放着一只装绿豆汤的保温杯。远处有人遛狗。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk on the summer solstice, pale orange-pink sky, sun still above the horizon. On a brick path, a 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt and shorts), jumps rope, the rope blurred into an arc, her shadow stretched very long across the path. A Chinese grandfather (short grey hair, old flat cap, light army-green cotton shirt with rolled sleeves) sits on a small green canvas stool under a plane tree, waving a palm-leaf fan, a thermos of mung bean soup at his feet. Someone walking a dog in the distance. Warm, leisurely, summery mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '六月二十一日，夏至。',

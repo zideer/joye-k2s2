@@ -9,11 +9,11 @@ export default {
   summary:
     '中班的最后一天，米老师给我们每人一本成长册。里面有我开学第一天的样子，有护蛋的证书，有蚕宝宝的照片，还有运动会那天的画。我一本一本翻，翻到最后一页，是空白的。米老师说，那一页留给大班。',
   cover: {
-    src: '',
+    src: 'images/stories/35.webp',
     alt: '教室的窗边，佳宜坐在小椅子上翻一本手工装订的成长册，米老师蹲在她旁边，手指着其中一页',
     description:
       '七月初的教室，窗外的树叶绿得很浓。佳宜坐在小椅子上，膝盖上摊着一本手工装订的小册子，封面画着星星和一棵小树，里面贴着照片和画。米老师（高马尾、米白开衫、向日葵胸针）蹲在她旁边，手指着其中一页，笑着说话。桌上放着几块切好的西瓜。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a kindergarten classroom in early July, deep green leaves outside the window. A 4-year-old Chinese girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow T-shirt), sits on a small chair with a hand-bound booklet on her knees, the cover decorated with stars and a little tree, photos and drawings pasted inside. A young teacher, Miss Mi (high ponytail, cream cotton cardigan, sunflower pin), crouches beside her, pointing at one page and smiling. Slices of watermelon on the table. Warm, tender, gently sad and hopeful mood. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '七月五日，中班最后一天。',

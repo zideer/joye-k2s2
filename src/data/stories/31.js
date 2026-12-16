@@ -9,11 +9,11 @@ export default {
   summary:
     '傍晚遛狗的时候，豆豆被一只猫吓得钻进了灌木丛，绳子的扣子开了。我在小区里一声一声地喊它的名字，天一点一点黑下来。最后，灌木丛里传出一声很细的“嘤”。它一直在那儿，听见我的声音才敢出来。',
   cover: {
-    src: '',
+    src: 'images/stories/31.webp',
     alt: '傍晚的小区，天已经暗下来，路灯刚亮，佳宜蹲在一片灌木丛前，两只手伸进去，眼睛里都是泪',
     description:
       '傍晚的小区，天是深蓝灰色，路灯刚亮，光晕发黄。一大片灌木丛长在楼与楼之间，枝叶密密地挤在一起。佳宜蹲在灌木前，膝盖跪在地上，两只手伸进枝叶里，脸上有泪痕，头发乱了，星星发卡歪到一边。爷爷站在她身后，手里拎着一条空牵引绳。地面上有零星的灯光。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 4-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese residential compound at dusk, deep blue-grey sky, streetlamps just on with warm halos. A thick hedge grows between buildings. A 4-year-old girl, Joye (messy shoulder-length wavy black hair, star hairpin askew, yellow T-shirt), kneels on the ground, both hands reaching into the hedge, tears on her cheeks. Behind her, a Chinese grandfather (short grey hair, old flat cap, light army-green cotton shirt with rolled sleeves) holds an empty leash. Sparse lamp light on the pavement, quiet and anxious mood, not frightening. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '那天傍晚，我照例带豆豆下楼。',

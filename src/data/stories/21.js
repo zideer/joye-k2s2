@@ -9,11 +9,11 @@ export default {
   summary:
     '豆豆第一次去公园，一出门就把牵引绳咬在嘴里，走到湖边又想冲进水里。爷爷把绳子收短，说规矩不是凶，是让它知道往哪儿走。后来遇到一只大狗，豆豆躲到我的腿后面，我忽然明白：它也会怕。',
   cover: {
-    src: '',
+    src: 'images/stories/21.webp',
     alt: '公园的湖边小路上，爷爷牵着牵引绳走在前面，佳宜跟在旁边，豆豆低着头闻地面，湖面上有几只鸭子',
     description:
       '五月的公园，湖边小路铺着石板，两边的草已经长得很高，柳枝垂到水面上。爷爷（花白短发、旧鸭舌帽、军绿色外套）握着牵引绳，走在前面。佳宜跟在旁边。豆豆（白色卷毛、橙色斑块、逗号眉毛）低着头，鼻子几乎贴地，短尾巴翘着。湖面上有几只鸭子在游，远处有长椅和开花的树。',
-    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese neighborhood park in May along a lakeside stone path, tall grass, willow branches touching the water. A Chinese grandfather (short grey hair, old flat cap, army-green jacket) holds a leash and walks ahead. Beside him, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow sweater), walks with him. A small teddy poodle, white curly fur with orange patches and comma eyebrows, trots with nose almost to the ground, tail up. Ducks swim on the lake, benches and blossoming trees in the distance. Bright spring light, cheerful and lively. No text, no letters, no words anywhere. 4:3 composition, high quality.`
+    prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a Chinese neighborhood park in May along a lakeside stone path, tall grass, willow branches touching the water. A Chinese grandfather (short grey hair, old flat cap, light army-green cotton shirt with rolled sleeves) holds a leash and walks ahead. Beside him, a 4-year-old girl, Joye (shoulder-length wavy black hair, yellow star hairpin, pale-yellow short-sleeved shirt), walks with him. A small teddy poodle, white curly fur with orange patches and comma eyebrows, trots with nose almost to the ground, tail up. Ducks swim on the lake, benches and blossoming trees in the distance. Bright spring light, cheerful and lively. No text, no letters, no words anywhere. 4:3 composition, high quality.`
   },
   body: [
     '豆豆到我们家两个多月了，还没有出过远门。',
