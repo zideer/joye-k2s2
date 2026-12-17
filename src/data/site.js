@@ -15,7 +15,7 @@ export const site = {
   repoName: 'joye-k2s2',
   ageRange: '4—6 岁 · 亲子共读',
   theme: '春天长一寸，我也长一寸。',
-  motto: '你好，春天！我是于佳宜。'
+  motto: '春天长一寸，我掉一颗牙。'
 };
 
 const stagePlan = [

@@ -17,7 +17,7 @@ const hero = () => `
   <section class="hero">
     <div class="hero__text">
       <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 中一班</p>
-      <h1 class="hero__title">你好，春天！<br /><span class="hero__name">我是于佳宜。</span></h1>
+      <h1 class="hero__title">春天长一寸，<br /><span class="hero__name">我掉一颗牙。</span></h1>
       <p class="hero__subtitle">这个学期，家里来了一只叫豆豆的小狗，幼儿园里有一篮需要照顾的蛋宝宝。我们在春分立鸡蛋，在谷雨种豆子，在运动会上看爸爸跑完最后一棒。四岁半的问题还没问完，我先掉了一颗牙。</p>
       <div class="hero__actions">
         <a class="button button--primary" href="#/stories/1">${icon('book')} 从开学那天读起</a>
